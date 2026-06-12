@@ -1,0 +1,66 @@
+# env / local config
+.env
+.env.*
+*.env
+*.local
+
+# dependencies / build / caches
+node_modules/
+.next/
+dist/
+build/
+.cache/
+.tmp/
+tmp/
+temp/
+__pycache__/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# generated media / captures
+screenshots/
+captures/
+exports/
+generated/
+tmp-outputs/
+outputs/reports/*.png
+outputs/reports/*.jpg
+outputs/reports/*.jpeg
+outputs/reports/*.webp
+outputs/reports/*.gif
+
+# raw source dumps / legacy folders
+raw/awwwards-components/
+raw/**/*.zip
+raw/**/*.rar
+raw/**/*.7z
+old/
+Old/
+archive/
+Archive/
+archives/
+Archives/
+Master Design/
+master-design/
+
+# large design/source artifacts
+*.psd
+*.ai
+*.sketch
